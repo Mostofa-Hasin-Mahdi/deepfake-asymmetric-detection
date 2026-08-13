@@ -4,14 +4,6 @@
 
 ---
 
-## Executive Summary
-
-Your thesis tackles a critical gap: deepfake detection systems are either accurate (cloud-based, high-latency) or fast (edge-based, lower accuracy). The "asymmetric resource allocation" angle suggests you're proposing intelligent distribution of computational resources—heavy models where needed, lightweight processing where possible. This is timely and publishable.
-
-**All recommended papers are completely free and accessible without university subscriptions.**
-
----
-
 ## Phase 1: Literature Survey (Days 1–5)
 
 ### Day 1–2: Foundational Deepfake Detection
@@ -245,8 +237,4 @@ With 18 days, you likely won't fully implement. Focus on:
 
 ## Final Note
 
-The "asymmetric resource allocation" framing is your competitive edge. The literature shows lightweight models exist (KAN, DistilDIRE), but none explicitly address dynamic, context-aware resource distribution. If you can articulate this gap and propose a concrete mechanism, your thesis has strong potential.
-
 **All resources listed above are 100% free and accessible without university subscriptions.**
-
-**Good luck with your thesis!**
