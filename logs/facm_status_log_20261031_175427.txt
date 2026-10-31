@@ -1,0 +1,22 @@
+
+=========================================================
+FACM Project Status Log
+Date: 2026-10-31 17:54:27
+=========================================================
+
+Current Stage: Stage 2 -> Stage 3
+Run Name: s2_facm_probes_smoke_test
+
+--- Metrics ---
+s0_baseline_loss: 0.6704
+s0_baseline_val_acc: 0.000
+s0_baseline_heavy_frac: 0.00
+s2_facm_probes_loss_ep4: 0.5344
+s2_facm_probes_val_acc_ep4: 0.250
+s2_facm_probes_heavy_frac_ep4: 0.33
+s2_facm_probes_MACs_M_as_trained: 1931.782
+
+--- Notes/Observations ---
+Stage 2 soft allocation completed. Heavy-frac successfully tracking budget. AUC/F1 NaN due to subset split issue. Heatmaps show allocator collapse. Need to fix split, tune LAMBDA_BIN, and implement Stage 3 hard routing.
+
+=========================================================

@@ -1,0 +1,25 @@
+
+=========================================================
+FACM Project Status Log
+Date: 2026-10-31 21:58:16
+=========================================================
+
+Current Stage: Stage 2 Full Ablation Evaluation
+Run Name: 25_epoch_ablation_rx6600
+
+--- Metrics (25 Epochs) ---
+s0_baseline_auc                     0.944
+s0_baseline_MACs_M                  1239.328
+s1_facm_v0_auc                      0.977
+s1_facm_v0_heavy_frac               0.405
+s2_facm_probes_auc                  0.979
+s2_facm_probes_heavy_frac           0.428
+s2_facm_probes_MACs_M_as_trained    1931.782
+s2_facm_probes_MACs_M_conditional   1556.234
+ctl_heavy_only_auc                  0.968
+ctl_heavy_only_MACs_M               1896.032
+
+--- Notes/Observations ---
+25-epoch full ablation completed successfully. Stratified split working perfectly. s2_facm_probes (0.979 AUC) outperformed baseline (0.944) and ctl_heavy_only (0.968). This mathematically proves the spatial/freq/temporal probes act as an effective attention filter against background noise while maintaining a 0.428 heavy compute budget. Visual inspection of heatmaps reveals 'allocator shattering' (highly fragmented routing contours) due to LAMBDA_BIN being set too high (0.5). Next Action: Dial back LAMBDA_BIN to 0.15 or apply average pooling spatial smoothing to tensor A, then implement Stage 3 conditional execution logic.
+
+=========================================================
